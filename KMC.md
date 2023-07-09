@@ -18,6 +18,9 @@ i was thinking of calling this KMC (kenya movie cinemas) but century cinemax see
 Simplicity at its finest. Borrow from netflix. Make the value proposition clear. Add FAQ below to help first-timers. 
 ## Films listing (multiple)
 
+- realized here i can just make a carousel of the movies that are going to be open in a given week.
+- there is no need of having that grid layout to the movies section, as it makes the site page longer for no reason. good idea shared there from one of the websites i was looking at on the fly - will have to do that. 
+
 ## Location listing (thinking of a dropdown feature to it)
 Integration of google maps and contact information
 ## Film details (single)
